@@ -1,29 +1,28 @@
-//import React from 'react'
-import MenuList from './components/MenuList';
-import {menu} from "./data/menu.js";
-import Catagory from './components/Catagory.jsx';
-import { useState } from 'react';
 
-const categories = ["All", ...new Set(menu.map((item)=>item.category))];
+import MenuList from './components/MenuList/MenuList';
+import Catagory from "./components/Category/Catagory.jsx";
+import { menu } from "./data/menu.js";
+import { useState } from "react";
 
 function App() {
 
-  const [category,setCategory] = useState("All");
+  const [selected,setSelected] = useState("All");
 
-  const filtered = 
-      category === "All"? menu : menu.filter((item) => item.category === item);
+     const categories = [
+    "All",
+    ...new Set(menu.map((item) => item.category))
+  ];
 
+  const filtedItem = selected === "All" ? menu : menu.filter((item) => item.category === selected)
   return (
-    <main>
-    <h1>Injibara University Menu Item Catalog</h1>
+    <main className='app-container'>
 
-    <Catagory categories={categories} selected={category} onSelect={setCategory}/>
-   
-    <MenuList item={filtered}/>
+      <h1>Online Cafe Ordering System</h1>
+      <Catagory categories={categories} selected={selected} onSelected={setSelected}/>
+      <MenuList item={filtedItem}/>
 
     </main>
-    
   )
 }
 
-export default App
+export default App;
