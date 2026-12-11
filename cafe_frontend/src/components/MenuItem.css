@@ -1,0 +1,78 @@
+
+/* Menu Item Card */
+.item_list > div {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+/* Item Name */
+.item_name {
+    font-size: 21px;
+    font-weight: 700;
+    color: #173b67;
+    margin: 0 0 10px;
+}
+
+/* Item Category */
+.item_catagory {
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: capitalize;
+    margin: 0 0 15px;
+}
+
+/* Item Price */
+.item_price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #16a34a;
+    margin: 15px 0;
+}
+
+/* Add to Cart Button */
+.item_add-btn {
+    width: 100%;
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.item_add-btn:hover:not(:disabled) {
+    background-color: #173b67;
+    transform: translateY(-2px);
+}
+
+/* Disabled Button */
+.item_add-btn:disabled {
+    background-color: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .item_list > div {
+        padding: 20px;
+    }
+
+    .item_name {
+        font-size: 19px;
+    }
+
+    .item_price {
+        font-size: 18px;
+    }
+}

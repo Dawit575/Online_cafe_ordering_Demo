@@ -1,0 +1,58 @@
+
+/* Main Menu List Container */
+.item_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Individual Menu Item Wrapper */
+.item_list > div {
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.item_list > div:hover {
+    transform: translateY(-5px);
+}
+
+/* Empty Item Message */
+.empty_item_list {
+    width: 100%;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px auto;
+    color: #64748b;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .item_list {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 18px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .item_list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .empty_item_list {
+        font-size: 16px;
+        padding: 30px 15px;
+    }
+}
